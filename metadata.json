@@ -1,0 +1,6 @@
+{
+  "name": "PilotLight",
+  "description": "AI-powered business intelligence, financial management, inventory, sales, and decision assistant for small businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
